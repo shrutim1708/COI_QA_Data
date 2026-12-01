@@ -1,0 +1,10 @@
+For each item, decide using ONLY the constitutional text supplied:
+- "distractor_wrong": true if the distractor answer is wrong or misleading according to the text;
+- "correct_answer_ok": true if the correct_answer is correct and supported by the text.
+CONSTITUTIONAL TEXT:
+{units}
+
+ITEMS:
+{items}
+
+Return ONLY a JSON list of objects {{"id": ..., "distractor_wrong": true|false, "correct_answer_ok": true|false}}.

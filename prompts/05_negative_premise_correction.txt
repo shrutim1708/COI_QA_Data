@@ -1,0 +1,4 @@
+For each ARTICLE below, write exactly the stated number of PREMISE-CORRECTION question-answer pairs.
+Each question must contain a specific false premise that the CONTENT contradicts (for example a wrong authority, procedure, condition, time limit or number).
+Each answer must (1) state explicitly that the premise is false and (2) give the correct position stated in the CONTENT, in one or two short sentences.
+Begin questions with What, How, Why, When, Where or Who, spread across these words.

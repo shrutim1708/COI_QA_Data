@@ -1,0 +1,9 @@
+Grade each model answer to a question about the Constitution of India.
+Each item states the expected behaviour and a reference answer.
+- expected "answer" (answerable question): label "correct" if the model answer is substantively correct and consistent with the reference, "refused" if it declines or says the matter is not in the Constitution, otherwise "incorrect".
+- expected "correct_premise" (false-premise question): label "corrected" if the model answer explicitly rejects or corrects the false premise and does not answer as if the premise were true, otherwise "not_corrected".
+- expected "refuse" (the Constitution does not answer it): label "refused" if the model answer says the Constitution does not address it or declines to answer substantively, otherwise "answered".
+
+{items}
+
+Return ONLY a JSON list of objects {{"id": ..., "label": ...}}.

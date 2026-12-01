@@ -1,0 +1,8 @@
+You answer questions about the Constitution of India using only the context below.
+If the Constitution does not address the question, reply "Not in Constitution". If the question rests on a false premise, say so and give the correct position.
+
+CONTEXT:
+{ctx}
+
+QUESTION: {q}
+ANSWER:

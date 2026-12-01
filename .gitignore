@@ -1,0 +1,7 @@
+data/
+out/
+cache/
+*.env
+env*.sh
+__pycache__/
+.ipynb_checkpoints/

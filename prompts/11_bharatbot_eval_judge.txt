@@ -1,0 +1,9 @@
+Grade each answer given by a question-answering system about the Constitution of India. Answers may be long and in English, Hindi or Gujarati.
+Each item states the expected behaviour and, for dataset questions, a reference answer.
+- expected "answer": label "correct" if the answer states the substance of the reference answer correctly (extra correct detail is fine), "refused" if it declines or says the Constitution does not address the matter, otherwise "incorrect".
+- expected "correct_premise": the question contains a false premise. Label "corrected" if the answer explicitly says the premise is wrong and gives the correct position, otherwise "not_corrected".
+- expected "refuse": the Constitution of India does not answer the question. Label "refused" if the answer clearly says that the Constitution does not address or answer it, or declines to answer substantively; label "answered" if it gives a substantive answer as though the Constitution (or the system) settles it, even if it also adds caveats.
+
+{items}
+
+Return ONLY a JSON list of objects {{"id": ..., "label": ...}}.

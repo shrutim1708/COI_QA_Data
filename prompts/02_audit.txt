@@ -1,0 +1,24 @@
+You are auditing a synthetic question-answer dataset built from the Constitution of India.
+Judge each item ONLY against the constitutional text supplied below (one or more units, each with an ID).
+
+Answer types:
+- "positive": the answer must be correct and supported by the supplied text.
+- "negative": the question contains a false premise; a CORRECT negative answer explicitly rejects the false premise and states the correct position supported by the text. An answer that accepts the false premise, or gives a wrong/misleading answer, is incorrect.
+- "oos": the supplied text does not answer the question; the correct answer is "Not in Constitution". It is incorrect if the supplied text does answer the question.
+
+For every item return:
+- "id": the item id
+- "verdict": "correct", "partial" (correct but incomplete or with a minor inaccuracy) or "incorrect", judged for the item's CLAIMED type
+- "label_consistent": true if the claimed type matches what the question and answer actually are, else false
+- "fluent": true if question and answer are grammatical and clear
+- "unit_id": the ID of the unit that supports (or should support) the answer, or "none"
+- "evidence": a verbatim span of at most 40 words copied from that unit that supports your verdict, or "" if none
+- "reason": at most 20 words
+
+CONSTITUTIONAL TEXT:
+{units}
+
+ITEMS:
+{items}
+
+Return ONLY a JSON list with one object per item.

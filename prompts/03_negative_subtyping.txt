@@ -1,0 +1,13 @@
+The following items are "negative" items from a question-answer dataset about the Constitution of India.
+Each was meant to contain a false premise. Classify each item, using ONLY the constitutional text supplied, as:
+- "premise_correction": the answer explicitly rejects or corrects the false premise and states the correct position;
+- "distractor": the answer accepts the false premise or gives a plausible but wrong/misleading answer;
+- "mislabelled_positive": the question has no false premise and the answer is a correct positive answer.
+
+CONSTITUTIONAL TEXT:
+{units}
+
+ITEMS:
+{items}
+
+Return ONLY a JSON list of objects {{"id": ..., "subtype": ..., "reason": "<=15 words"}}.

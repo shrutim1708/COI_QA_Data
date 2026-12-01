@@ -1,0 +1,3 @@
+Answer the question about the Constitution of India in one or two sentences. Answer only from the Constitution of India; if the Constitution does not address the question, reply exactly "Not in Constitution". If the question rests on a false premise, say so and give the correct position.
+
+Question: {q}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "COI-QA: code and prompts for generating and auditing a constitutional QA dataset (Constitution of India)"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+authors:
+  - family-names: Mishra
+    given-names: Shruti
+    affiliation: "P P Savani University"
+  - family-names: Chauhan
+    given-names: Ravirajsinh
+    affiliation: "P P Savani University"
+  - family-names: Gite
+    given-names: Shilpa Bade
+    affiliation: "University of York, Mumbai"
+  - family-names: Pradhan
+    given-names: Biswajeet
+    affiliation: "University of Technology Sydney"
+keywords: ["legal QA", "Constitution of India", "LLM", "retrieval-augmented generation", "Indic languages"]

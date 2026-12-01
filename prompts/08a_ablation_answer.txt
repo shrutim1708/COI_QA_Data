@@ -1,0 +1,4 @@
+Answer the question about the Constitution of India in the style of the examples.{ctx}
+{ex}
+QUESTION: {q}
+ANSWER:

@@ -1,0 +1,7 @@
+For each question below, decide whether the Constitution of India text supplied WITH THAT QUESTION answers it.
+Answer "answerable" if the passages state the answer, "partly" if they answer part of it or answer it only by clear implication, and "not_answerable" if they do not.
+Judge only from the supplied passages.
+
+{items}
+
+Return ONLY a JSON list of objects: {{"id": ..., "status": "answerable"|"partly"|"not_answerable", "unit_id": "<supporting passage unit id or none>", "evidence": "<verbatim span <=30 words or empty>"}}

@@ -1,0 +1,3 @@
+For each ARTICLE below, write exactly the stated number of DISTRACTOR items.
+Each item has a question answerable from the CONTENT, a plausible but WRONG answer ("distractor") and the correct answer from the CONTENT ("correct_answer").
+Begin questions with What, How, Why, When, Where or Who, spread across these words.

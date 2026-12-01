@@ -2,7 +2,7 @@
 
 Code, prompts and notebooks for generating and auditing a balanced question–answer dataset for the Constitution of India.
 
-**Dataset and all evaluation outputs (Zenodo):** https://doi.org/`[DATA DOI]`  
+**Dataset and all evaluation outputs (Zenodo):** https://doi.org/10.5281/zenodo.24725869  
 **This code, archived (Zenodo):** https://doi.org/`[CODE DOI]`
 
 ## Contents
